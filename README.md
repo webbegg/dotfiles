@@ -11,3 +11,7 @@ Clone this repository
 Run stow command
 stow . -t ~
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
